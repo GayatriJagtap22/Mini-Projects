@@ -1,1 +1,81 @@
+body {
+    text-align: center;
+}
+/* 
+.btn1 {
+    height:200px;
+    width:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 20px 40px 0 0;
+    background-color: red;
+}
 
+.btn2 {
+    height:200px;
+    width:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 20px 40px 0 0;
+    background-color: blue;
+}
+
+.btn3 {
+    height:200px;
+    width:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 20px 40px 0 0;
+    background-color: green;
+}
+
+.btn4 {
+    height:200px;
+    width:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 20px 40px 0 0;
+    background-color: yellow;
+} */
+
+
+
+
+
+
+
+.btn {
+    height:200px;
+    width:200px;
+    border-radius: 20%;
+    border: 10px solid black;
+    margin: 2.5rem;
+    
+} 
+
+.btn-container {
+    /*  To get all box in one line */
+    display: flex;
+
+    justify-content: center;
+}
+
+.yellow {
+    background-color: yellow;
+}
+
+.green {
+    background-color: green;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.red {
+    background-color: red;
+}
+
+.flash {
+    background-color: white;
+}
